@@ -23,3 +23,8 @@ jobs:
 
       - name: Run tests
         run: npm test
+
+      - name: Run dependency security audit
+        run: npm audit --audit-level=high
+
+
